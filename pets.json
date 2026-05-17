@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "last_updated": "2026-05-17",
+  "pets": [
+    {
+      "id": "bright_001",
+      "name": "Auros",
+      "emotion": "bright",
+      "level": 1,
+      "description": "Born from your brightest 
+                       moments, Auros carries the 
+                       warmth you gave it.",
+      "total_stages": 6,
+      "stages": [
+        {
+          "stage": 1,
+          "stage_name": "Egg",
+          "journals_required": 0,
+          "image_url": "https://res.cloudinary.com/
+                        lore/image/upload/pets/
+                        auros_stage1.png"
+        },
+        {
+          "stage": 2,
+          "stage_name": "Cracked",
+          "journals_required": 5,
+          "image_url": "https://res.cloudinary.com/
+                        lore/image/upload/pets/
+                        auros_stage2.png"
+        },
+        {
+          "stage": 3,
+          "stage_name": "Hatchling",
+          "journals_required": 15,
+          "image_url": "https://res.cloudinary.com/
+                        lore/image/upload/pets/
+                        auros_stage3.png"
+        },
+        {
+          "stage": 4,
+          "stage_name": "Juvenile",
+          "journals_required": 35,
+          "image_url": "https://res.cloudinary.com/
+                        lore/image/upload/pets/
+                        auros_stage4.png"
+        },
+        {
+          "stage": 5,
+          "stage_name": "Mature",
+          "journals_required": 70,
+          "image_url": "https://res.cloudinary.com/
+                        lore/image/upload/pets/
+                        auros_stage5.png"
+        },
+        {
+          "stage": 6,
+          "stage_name": "Mythical",
+          "journals_required": 120,
+          "image_url": "https://res.cloudinary.com/
+                        lore/image/upload/pets/
+                        auros_stage6.png"
+        }
+      ]
+    },
+    {
+      "id": "bright_002",
+      "name": "Solfen",
+      "emotion": "bright",
+      "level": 2,
+      "description": "Second of the Bright lineage. 
+                       Appears only after Auros 
+                       reaches Mythical.",
+      "total_stages": 6,
+      "stages": [ ]
+    }
+  ]
+}
